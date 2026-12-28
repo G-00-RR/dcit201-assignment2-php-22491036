@@ -1,5 +1,5 @@
 <?php
-// Name: YOUR NAME | Student ID: 22491036 | Question 1
+// Name: Razak Rakib | Student ID: 22491036 | Question 1
 
 require_once 'StudentRecord.php';
 
