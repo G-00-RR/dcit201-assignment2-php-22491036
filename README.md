@@ -1,6 +1,6 @@
 # DCIT 201 PHP Assignment
 
-**Name:** YOUR NAME
+**Name:** Razak Rakib
 **Student ID:** 22491036
 **Repository:** PASTE YOUR LINK
 
